@@ -5,12 +5,17 @@
     <title>회원 관리 시스템</title>
 </head>
 <body>
+
+    <a href="join.html">회원가입</a>
+    <a href="search.html">회원검색</a><br>
+
     <h1>회원 관리 시스템</h1>
-    <form action = 'j_process.php' method = 'post'>
+    <form action = 'j_process.php' enctype="multipart/form-data" method = 'post'>
         Name: <input type = 'text' name = 'uname'><br>
         Gender: <input type = 'radio' name = 'r1' value = 'male' checked> 남성
                 <input type = 'radio' name = 'r1' value = 'female'> 여성<br>
         Birth: <input type = 'date' name = 'birth'><br>
+        Photo: <input type= "file" name="photo"><br>
         <input type = 'submit' value = '가입'>
     </form>
 </body>
