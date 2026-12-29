@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>자바스크립트</title>
+    <script>
+        function checkinput()
+            {
+                switch(form1.school.value)
+                {
+                    case "seoul":
+                        document.form1.location.value = "서울특별시 관악구 관악로 1";
+                        break;
+                    case "baekseok":
+                        document.form1.location.value = "충청남도 천안시 동남구 백석대학로 31";
+                        break;
+                    case "dankook":
+                        document.form1.location.value = "경기도 용인시 기흥구 덕영대로 152번길 61";
+                        break;
+                    case "dongguk":
+                        document.form1.location.value = "서울특별시 중구 필동로 1길 30";
+                        break;
+                    case "busan":
+                        document.form1.location.value = "부산광역시 금정구 부산대학로 63번길 2";    
+                        break;
+                    default:
+                        alert("대학을 선택하세요.");
+                }
+            }
+    </script>
+</head>
+<body>
+    <form name="form1">
+        <select name="school" onchange="checkinput()">
+            <option value="">-- 학교 선택 --</option>
+            <option value="seoul">서울대학교</option>
+            <option value="baekseok">백석대학교</option>
+            <option value="dankook">단국대학교</option>
+            <option value="dongguk">동국대학교</option>
+            <option value="busan">부산대학교</option>
+        </select>
+        <input type="button" value="확인" onclick="checkinput()">
+        기본주소: <input type="text" name="location" disabled> <br>
+        전공: 
+        <input type="checkbox" name="check1" value="1"> 의학
+        <input type="checkbox" name="check2" value="2"> 공학
+        <input type="checkbox" name="check3" value="3"> 경영학
+        <input type="checkbox" name="check4" value="4"> 법학
+    </form>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>자바스크립트</title>
+    <script>
+        // let arr = new Array(50);
+        // function fct() {                
+        //     for(let i = 0; i < 50; i++) {
+        //         arr[i] = i + 1;
+        //         window.document.write(arr[i]+" ");
+        //         if(arr[i] % 10 == 0) {
+        //             window.document.write("<br>");
+        //         }
+        //     }            
+        // }
+
+        // let seat = [];
+        // function fct() {
+        //     for(let i = 0; i < 50; i++) {
+        //         seat[i] = i + 1;
+        //         window.document.write(seat[i]+" ");
+        //     }
+        // }
+
+        function fct() {
+        document.write("<table border='1'><tr>");
+
+        for (let i = 0; i < 50; i++) {
+            document.write("<td>" + (i + 1) + "</td>");
+
+            if ((i + 1) % 10 == 0) {
+                document.write("</tr>");
+
+                if (i < 49) {
+                    document.write("<tr>");
+                }
+            }
+        }
+
+    document.write("</table>");
+}
+    </script>
+</head>
+<body>
+    <input type="button" value="Click Me" onclick="fct()">
+</body>
+</html>
